@@ -3,7 +3,7 @@ export function localeFrom(value: string | undefined): Locale { return value ===
 export const copy = {
   fa: {
     home: "صفحهٔ اصلی", features: "امکانات", how: "چطور کار می‌کند؟", preview: "پیش‌نمایش",
-    login: "ورود", signup: "شروع رایگان", account: "حساب من", logout: "خروج از حساب",
+    login: "ورود", signup: "شروع رایگان", account: "حساب من", dashboard: "رفتن به داشبورد", logout: "خروج از حساب",
     language: "تغییر زبان به انگلیسی", theme: "تغییر حالت روشن و تاریک",
     pill: "کوتاه‌تر به اشتراک بگذارید. بهتر دیده شوید.",
     heading: "لینک‌های طولانی را به", accent: "فرصت‌های تازه", ending: "تبدیل کنید",
@@ -37,7 +37,7 @@ export const copy = {
     stepsEyebrow: "از ایده تا اشتراک‌گذاری", stepsTitle: "سه قدم تا یک لینک بهتر",
     steps: [
       { title: "حسابتان را بسازید", text: "با ایمیل و رمز عبور، فضای شخصی لینک‌هایتان را داشته باشید." },
-      { title: "لینکتان را کوتاه کنید", text: "آدرس مقصد را وارد کنید و اگر خواستید، نام دلخواهتان را به آن بدهید." },
+      { title: "لینکتان را کوتاه کنید", text: "آدرس مقصد را وارد کنید. اگر آدرس کوتاه دلخواه می‌خواهید، لینک را از داشبورد بسازید." },
       { title: "به اشتراک بگذارید و ببینید", text: "لینک را کپی کنید، بفرستید و کلیک‌هایش را از داشبورد دنبال کنید." },
     ],
     ctaTag: "لینک بعدی‌تان را متفاوت بسازید", ctaTitle: "آماده‌اید لینک‌هایتان را سر و سامان بدهید؟",
@@ -60,7 +60,7 @@ export const copy = {
   },
   en: {
     home: "Home", features: "Features", how: "How it works", preview: "Preview",
-    login: "Log in", signup: "Get started", account: "My account", logout: "Log out",
+    login: "Log in", signup: "Get started", account: "My account", dashboard: "Go to dashboard", logout: "Log out",
     language: "Switch language to Persian", theme: "Switch light and dark mode",
     pill: "Share a little shorter. Go a little further.",
     heading: "Turn your long links into", accent: "new possibilities", ending: "",
@@ -94,7 +94,7 @@ export const copy = {
     stepsEyebrow: "From an idea to the world", stepsTitle: "Three steps to a better link",
     steps: [
       { title: "Make yourself at home", text: "Sign up with your email and password for a personal space for your links." },
-      { title: "Make your link shorter", text: "Paste a destination and give your short link a custom name if you like." },
+      { title: "Make your link shorter", text: "Paste your destination URL. To choose a custom short address, create the link in your dashboard." },
       { title: "Share it. See what happens.", text: "Copy your link, send it out, and follow its clicks from your dashboard." },
     ],
     ctaTag: "Make your next link a better one", ctaTitle: "Ready to give your links a fresh start?",
